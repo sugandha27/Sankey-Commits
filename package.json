@@ -1,0 +1,25 @@
+{
+  "name": "sankey-commits",
+  "version": "1.0.0",
+  "description": "Visualize your git contributions as a Sankey Diagram",
+  "main": "index.js",
+  "bin": {
+    "sankey-commits": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "git",
+    "sankey",
+    "visualization",
+    "contributions",
+    "commits"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "simple-git": "^3.22.0"
+  }
+}
